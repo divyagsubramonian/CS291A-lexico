@@ -45,6 +45,7 @@ def main() -> None:
     parser.add_argument("--results_file_name", default=None,
                         help="Override the auto-generated result filename")
     parser.add_argument("--gpu_id", type=int, default=0, help="CUDA device id (default 0)")
+    parser.add_argument("--limit", type=float, default=None)
     args = parser.parse_args()
 
     if torch.cuda.is_available():
@@ -100,7 +101,7 @@ def main() -> None:
     task_manager = lm_eval.tasks.TaskManager()
     task_dict = lm_eval.tasks.get_task_dict(args.tasks, task_manager)
 
-    eval_out = lm_eval.evaluate(lm=hf_lm, task_dict=task_dict)
+    eval_out = lm_eval.evaluate(lm=hf_lm, task_dict=task_dict, limit=args.limit)
 
     if not args.results_file_name:
         args.results_file_name = _default_results_name(
