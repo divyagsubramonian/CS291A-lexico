@@ -1,0 +1,10 @@
+# --- add to the repo's top-level .gitignore ---
+lexico/dictionary_learning/dictionaries/
+lexico/dictionary_learning/runs/
+*.out
+*_codes.pt
+*_rows.csv
+*_posting_hist.pt
+*_detail.pt
+caches/
+__pycache__/

@@ -1,0 +1,7 @@
+setting,dictionary_trained_at,sparsity,bytes_per_vector,memory_pct,recon_err,flexible,flexible_stderr,strict,strict_stderr
+full_cache,,,256,100.0,,0.640,0.0340,0.630,0.0342
+lexico,8,8,26,10.2,0.513,0.415,0.0349,0.390,0.0346
+lexico,8,12,38,14.8,,0.630,0.0342,0.575,0.0350
+lexico,8,16,50,19.5,0.367,0.670,0.0333,0.625,0.0343
+lexico,24,16,50,19.5,,0.680,0.0331,0.615,0.0345
+lexico,24,24,74,28.9,0.210,0.680,0.0331,0.675,0.0332
