@@ -95,3 +95,6 @@ recent-k, and sink+recent (first 4 + last k−4 tokens, StreamingLLM-style).
 4. Retrieval quality only (no end-to-end decoding with index-only attention)
 5. Top-m atom selection is a simplified form of WAND/MaxScore
 6. One model size (3B), single prompt per needle setting
+
+## AI Disclosure
+We utilized Claude Code to assist in implementing our source code and analyzing the results. All commits to this repository and the entirety of our project report were written by hand by our group members (Divya and Arjun).
