@@ -8,6 +8,8 @@
 
 </div>
 
+# IMPORTANT: For Divya and Arjun's work on CS 291A, look inside the ir_experiments directory.
+
 ## Description  
 (Repository WIP)
 
